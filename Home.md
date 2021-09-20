@@ -3,10 +3,33 @@ Welcome to the Rimworld-Stuff wiki!
 ---
 
 1. Pawns <details> <summary></summary> 
-   1. Humanlike <details> <summary></summary>  
-      1. Colonists
-      1. Prisoners
-      1. Slaves
+   1. Humanlikes <details> <summary></summary>  
+      1. Human <details> <summary></summary>  
+         1. Bodyparts <details> <summary></summary>  
+            1. Torso <details> <summary></summary>  
+               1. Heart
+               1. Kidneys <details> <summary></summary>  
+               1. Lungs <details> <summary></summary>  
+               1. Liver
+               1. Stomach
+               1. Spine
+               1. Sternum
+               1. Clavicles <details> <summary></summary>  
+                  1. Left Clavicle
+                  1. Right Clavicle
+               1. Ribcage
+               1. Pelvis
+               1. Head <details> <summary></summary>  
+                  1. Skull <details> <summary></summary>  
+                     1. Brain
+                     1. Nose
+                     1. Jaw
+                     1. Ears <details> <summary></summary>  
+                        1. Left Ear
+                        1. Right Ear
+                     1. Eyes <details> <summary></summary>  
+                        1. Left Eye
+                        1. Right Eye
    1. Animals <details> <summary></summary> 
       1. Domesticated <details> <summary></summary>  
          1. Pig
