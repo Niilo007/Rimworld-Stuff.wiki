@@ -3,7 +3,7 @@ Welcome to the Rimworld-Stuff wiki!
 ---
 
 1. Pawns <details> <summary></summary> 
-   1. Humans <details> <summary></summary>  
+   1. Humanlike <details> <summary></summary>  
       1. Colonists
       1. Prisoners
       1. Slaves
@@ -23,4 +23,34 @@ Welcome to the Rimworld-Stuff wiki!
       1. Megaspider
 </details>
 
+2. Base Design <details> <summary></summary> 
+   1. Prisons <details> <summary></summary>  
+      1. Cell <details> <summary></summary>  
+         1. Bed
+         1. Sink
+         1. Toilet
+         1. Table + Chair
+         1. End Table
+         1. Dresser
+         1. Cabinet
+      1. Common Area <details> <summary></summary>  
+         1. Nutrient Paste
+         1. Table + Chairs
+         1. Meal Fridge
+   1. Bedrooms <details> <summary></summary> 
+      1. Bed
+      1. End Table
+      1. Dresser
+      1. Cabinet
+</details>
 
+3. Weapons <details> <summary></summary> 
+   1. Melee Weapons <details> <summary></summary> 
+      1. Blunt<details> <summary></summary>  
+         1. Optimal Material <details> <summary></summary> 
+            1. Uranium
+      1. Sharp <details> <summary></summary> 
+         1. Optimal Material <details> <summary></summary> 
+            1. Plasteel
+   1. Ranged Weapons <details> <summary></summary> 
+</details>
