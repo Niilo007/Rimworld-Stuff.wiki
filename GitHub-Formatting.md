@@ -2,6 +2,9 @@
   * and stuff
     * etc
 
+- [ ] Test box 1
+- [ ] Test box 2
+
 ## Code block
 
 ```C#
