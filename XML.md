@@ -1,3 +1,59 @@
+# Defs / ThingDef
+```xml
+<Defs>
+	<ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+		<defName>MeleeWeapon_Katana</defName>
+		<label>katana</label>
+		<description>An ancient sword with a curved blade. Used by great warriors for fast slashing and stabbing attacks.</description>
+		<techLevel>Medieval</techLevel> <!-- Medieval | Spacer -->
+		<costStuffCount>110</costStuffCount>
+		<equippedAngleOffset>-65</equippedAngleOffset>
+	</ThingDef>
+</Defs>
+```
+
+# Defs / ThingDef / stuffCategories
+```xml
+<Defs>
+	<ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+		<stuffCategories>
+			<li>Metallic</li>
+			<li>Woody</li>
+			<li>Fabric</li>
+		</stuffCategories>
+	</ThingDef>
+</Defs>
+```
+
+# Defs / ThingDef / graphicData
+```xml
+<Defs>
+	<ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+		<graphicData>
+			<texPath>Things/Item/Equipment/WeaponMelee/Katana</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+	</ThingDef>
+</Defs>
+```
+
+# Defs / ThingDef / recipeMaker
+```xml
+<Defs>
+	<ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+		<recipeMaker>
+			<researchPrerequisite>LongBlades</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>7</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+	</ThingDef>
+</Defs>
+```
+
+
+
+
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
