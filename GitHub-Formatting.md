@@ -3,7 +3,7 @@
     * etc
 
 - [ ] Test box 1
-- [ ] Test box 2
+- [x] Test box 2
 
 ## Code block
 
