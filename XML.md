@@ -1,3 +1,29 @@
+# Example of patching items to be a part of a different research project
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <!-- Fixing these trenches -->
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/ThingDef[defName="VFES_Trench"]/researchPrerequisites</xpath>
+			<value>
+			   <researchPrerequisites><li>ComplexFurniture</li></researchPrerequisites>
+			 </value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/ThingDef[defName="VFES_Platform"]/researchPrerequisites</xpath>
+			<value>
+			   <researchPrerequisites><li>ComplexFurniture</li></researchPrerequisites>
+			 </value>
+	</Operation>
+
+
+</Patch>
+```
+
+
 # Defs / ThingDef
 ```xml
 <Defs>
