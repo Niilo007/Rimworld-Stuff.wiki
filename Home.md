@@ -9,7 +9,11 @@ Welcome to the Rimworld-Stuff wiki!
             1. Torso <details> <summary></summary>  
                1. Heart
                1. Kidneys <details> <summary></summary>  
+                  1. Left Kidney 
+                  1. Right Kidney 
                1. Lungs <details> <summary></summary>  
+                  1. Left Lung
+                  1. Right Lung
                1. Liver
                1. Stomach
                1. Spine
