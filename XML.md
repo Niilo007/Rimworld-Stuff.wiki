@@ -2,18 +2,18 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-	<!-- ========================== Composite Vest ========================== -->
+	<!-- ========================== Blank Armor Piece ========================== -->
 
   <ThingDef ParentName="ArmorMachineableBase">
-    <defName>Apparel_Osprey</defName>
-    <label>composite plate carrier</label>
-    <description>A large vest with composite armor plates inserted in the chest and back, and multiple pouches for storing magazines/equipment. While quite effective at deflecting gunshots and stabbing attacks against the chest, it does nothing to protect the limbs.</description>
-	<techLevel>Spacer</techLevel>
+    <defName>N007_Blank_Armor</defName>
+    <label>Cool armor piece</label>
+    <description>A piece of armor.</description>
+	<techLevel>Spacer</techLevel> <!-- Spacer |  -->
     <recipeMaker>
 		<researchPrerequisite>CompositeArmour</researchPrerequisite>
 		<unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
 		<skillRequirements>
-			<Crafting>7</Crafting>
+			<Crafting>7</Crafting> <!-- 1 - 20 -->
 		</skillRequirements>
     </recipeMaker>
     <graphicData>
@@ -42,7 +42,7 @@
     </equippedStatOffsets>
     <costStuffCount>60</costStuffCount>
     <stuffCategories>
-		<li>Fabric</li>
+		<li>Fabric</li> <!-- Fabric |  -->
     </stuffCategories>
     <costList>
       <Steel>20</Steel>
