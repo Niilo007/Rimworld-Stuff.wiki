@@ -32,6 +32,7 @@
 		<graphicData>
 			<texPath>Things/Item/Equipment/WeaponMelee/Katana</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.00</drawSize>
 		</graphicData>
 	</ThingDef>
 </Defs>
