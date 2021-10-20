@@ -8,4 +8,18 @@
          1. Crouch / prone
 </details>
 
+---
+
+* Ships <details> <summary></summary> 
+  * Military <details> <summary></summary> 
+    * Fighter
+    * Tank
+  * Civilian <details> <summary></summary> 
+    * Transport
+    * Miner
+    * Welder
+    * Grinder
+</details>
+
+---
 
