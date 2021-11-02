@@ -24,8 +24,8 @@
       1. rotatable 
       1. pathCost
       1. fillPercent
-      1. 
-      1. 
+      1. rotatable
+      1. size
       1. 
       1. tickerType <details> <summary></summary> 
       1. drawerType <details> <summary></summary> 
