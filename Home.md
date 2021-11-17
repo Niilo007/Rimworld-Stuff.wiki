@@ -4,6 +4,8 @@ Welcome to the Rimworld-Stuff wiki!
 
 [Niilo's QoL]()
 
+---
+
 1. Pawns <details> <summary></summary> 
    1. Humanlikes <details> <summary></summary>  
       1. Human <details> <summary></summary>  
