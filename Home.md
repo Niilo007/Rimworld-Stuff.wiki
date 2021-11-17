@@ -2,7 +2,7 @@ Welcome to the Rimworld-Stuff wiki!
 
 ---
 
-[Niilo's QoL]()
+[Niilo's QoL](https://github.com/Niilo007/Rimworld-Stuff/wiki/Niilo's-QoL)
 
 ---
 
