@@ -13,13 +13,25 @@
          1. shadowData <details> <summary></summary> 
             1. volume
          1. damageData <details> <summary></summary> 
-            1. rect
+            1. rectN
+            1. rectS
+            1. rectE
+            1. rectW
+            1. cornerTR
          1. graphicClass <details> <summary></summary>
             1. Graphic_Multi
             1. Graphic_Single
          1. drawSize
       1. altitudeLayer <details> <summary></summary> 
+         1. Building
+         1. BuildingOnTop
+         1. Item
+         1. Pawn
+         1. Blueprint
       1. passability <details> <summary></summary> 
+         1. Standable
+         1. Impassable
+         1. PassThroughOnly
       1. constructEffect <details> <summary></summary> 
       1. rotatable 
       1. pathCost
@@ -28,6 +40,7 @@
       1. size
       1. 
       1. tickerType <details> <summary></summary> 
+         1. Normal
       1. drawerType <details> <summary></summary> 
       1. statBases <details> <summary></summary> 
          1. MaxHitPoints
@@ -35,4 +48,6 @@
          1. MaxHitPoints
          1. Flammability
          1. Mass
+      1. thingCategories <details> <summary></summary> 
+         1. BuildingsMisc
 </details>
