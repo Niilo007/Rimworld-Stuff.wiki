@@ -33,6 +33,10 @@
          1. Impassable
          1. PassThroughOnly
       1. constructEffect <details> <summary></summary> 
+      1. costList <details> <summary></summary> 
+         1. Steel
+         1. ComponentIndustrial
+         1. ComponentSpacer
       1. rotatable 
       1. pathCost
       1. fillPercent
