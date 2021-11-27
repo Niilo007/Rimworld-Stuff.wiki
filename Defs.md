@@ -40,7 +40,6 @@
       1. rotatable 
       1. pathCost
       1. fillPercent
-      1. rotatable
       1. size
       1. 
       1. tickerType <details> <summary></summary> 
@@ -54,4 +53,8 @@
          1. Mass
       1. thingCategories <details> <summary></summary> 
          1. BuildingsMisc
+      1. building <details> <summary></summary> 
+         1. isInert | Bool
+         1. isEdifice | Bool
+         1. ai_chillDestination | Bool
 </details>
