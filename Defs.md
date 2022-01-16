@@ -57,3 +57,31 @@
       * isEdifice | Bool
       * ai_chillDestination | Bool
 </details>
+
+
+
+```xml
+<Defs>
+  <ThingDef ParentName="" Name="" Abstract="True">
+  <defName></defName>
+  <label></label>
+  <description></description>
+  <graphicData>
+    <texPath></texPath>
+  </graphicData>
+  <uiIconPath></uiIconPath>
+  <statBases>
+    <WorkToBuild>INT</WorkToBuild>
+    <Flammability>%</Flammability>
+    <Beauty>INT</Beauty>
+  </statBases>
+  <altitudeLayer>FloorEmplacement</altitudeLayer>
+  <building>
+    <ai_neverTrashThis>true</ai_neverTrashThis>
+  </building>
+  <modExtensions>
+    <li Class="UndergroundConduits.PowerConduit" />
+  </modExtensions>
+</ThingDef>
+</Defs>
+```
